@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presupuesto de encimera a medida — KASA</title>
+<meta name="description" content="Configura tu encimera: material, medidas, grosor, canto y extras.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/marca/favicon.jpg">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div class="proto"><b>MODELO / PROTOTIPO</b> — propuesta de web para KASA, no es la web publicada. Lo marcado en <span style="background:#fff4e6;color:#8a4a0f;padding:0 6px;border-radius:3px">naranja</span> está pendiente de confirmar con María.</div>
+<header class="hdr">
+ <div class="wrap">
+  <a class="logo" href="index.html" aria-label="KASA Luxury Kitchen Stone — inicio"><span class="l1">K.A.S.A</span><span class="l2">LUXURY</span><span class="l3">KITCHEN STONE</span></a>
+  <nav class="nav" aria-label="Menú principal"><a href="index.html">Inicio</a><a href="materiales.html">Materiales</a><a href="proyectos.html">Proyectos</a><a href="tienda.html">Tienda</a><a href="presupuesto.html" class="on">Presupuesto</a><a href="sobre-nosotros.html">Sobre nosotros</a><a href="contacto.html">Contacto</a></nav>
+  <div class="hdr-act">
+   <a class="ico" href="https://wa.me/34674783276" aria-label="WhatsApp" title="WhatsApp 674 783 276" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg></a>
+   <a class="ico" href="carrito.html" aria-label="Carrito"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 7h14l-1.4 12.2a1 1 0 0 1-1 .8H7.4a1 1 0 0 1-1-.8L5 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="cart-n"></span></a>
+   <a class="btn sm" href="presupuesto.html">Pedir presupuesto</a>
+   <button class="burger" data-open-menu aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+ </div>
+</header>
+<div class="drawer" role="dialog" aria-label="Menú">
+ <button class="close" data-close-menu aria-label="Cerrar">×</button>
+ <a href="index.html">Inicio</a><a href="materiales.html">Materiales</a><a href="proyectos.html">Proyectos</a><a href="tienda.html">Tienda</a><a href="presupuesto.html">Presupuesto</a><a href="sobre-nosotros.html">Sobre nosotros</a><a href="contacto.html">Contacto</a><a href="carrito.html">Carrito</a>
+ <a class="btn" href="presupuesto.html">Pedir presupuesto</a>
+</div>
+<main>
+
+<section class="page-hero"><div class="wrap">
+ <div class="crumbs"><a href="index.html">Inicio</a> / Presupuesto</div>
+ <span class="eyebrow light">Configurador</span><h1>Tu encimera a medida</h1>
+ <p>Responde a cinco preguntas y te enviamos un presupuesto. No hace falta saberlo todo: si dudas, márcalo y te asesoramos.</p>
+</div></section>
+<section class="stone">
+ <div class="wrap cfg">
+  <form id="cfg" data-demo="Solicitud recibida" novalidate>
+   <div class="cfg-step"><h3><span class="n">1</span>¿Qué proyecto es?</h3><p class="hint">Elige el tipo de pieza principal.</p>
+    <div class="opts c4"><div class="opt"><input type="radio" name="tipo" id="tipo-cocina" value="cocina" data-label="Cocina" checked><label for="tipo-cocina"><b>Cocina</b><small>Encimera y frontal</small></label></div><div class="opt"><input type="radio" name="tipo" id="tipo-isla" value="isla" data-label="Isla"><label for="tipo-isla"><b>Isla</b><small>Con o sin cascada</small></label></div><div class="opt"><input type="radio" name="tipo" id="tipo-bano" value="bano" data-label="Baño"><label for="tipo-bano"><b>Baño</b><small>Encimera o lavabo</small></label></div><div class="opt"><input type="radio" name="tipo" id="tipo-otro" value="otro" data-label="Otro"><label for="tipo-otro"><b>Otro</b><small>Pared, escalera, mesa…</small></label></div></div>
+   </div>
+   <div class="cfg-step"><h3><span class="n">2</span>Material</h3><p class="hint">Si aún no lo sabes, elige «Asesoradme».</p>
+    <div class="opts c3">
+     <div class="opt"><input type="radio" name="material" id="material-sinterizado" value="sinterizado" data-label="Porcelánico / sinterizado" checked><label for="material-sinterizado"><span class="sw" style="background-image:url(img/materiales/placa-blanco-vetas-doradas-sm.jpg)"></span><b>Porcelánico / sinterizado</b><small>Neolith, Dekton, Ascale, Laminam…</small></label></div>
+     <div class="opt"><input type="radio" name="material" id="material-cuarzo" value="cuarzo" data-label="Cuarzo"><label for="material-cuarzo"><span class="sw" style="background-image:url(img/materiales/placa-gris-cemento-sm.jpg)"></span><b>Cuarzo</b><small>Silestone, Compac</small></label></div>
+     <div class="opt"><input type="radio" name="material" id="material-marmol" value="marmol" data-label="Mármol"><label for="material-marmol"><span class="sw" style="background-image:url(img/materiales/placa-onice-ambar-sm.jpg)"></span><b>Mármol</b><small>Piedra natural</small></label></div>
+     <div class="opt"><input type="radio" name="material" id="material-granito" value="granito" data-label="Granito"><label for="material-granito"><span class="sw" style="background-image:url(img/materiales/placa-gris-oscuro-sm.jpg)"></span><b>Granito</b><small>Piedra natural</small></label></div>
+     <div class="opt"><input type="radio" name="material" id="material-exotica" value="exotica" data-label="Piedra exótica"><label for="material-exotica"><span class="sw" style="background-image:url(img/materiales/placa-onice-azul-sm.jpg)"></span><b>Piedra exótica</b><small>Placas singulares</small></label></div>
+     <div class="opt"><input type="radio" name="material" id="material-nose" value="nose" data-label="Asesoradme"><label for="material-nose"><span class="sw" style="background:linear-gradient(135deg,#1d1b18,#3a342c)"></span><b>Asesoradme</b><small>Os cuento el uso y el estilo</small></label></div>
+    </div>
+    <div class="row2" style="margin-top:18px">
+     <div class="fld"><label for="marca">Marca (opcional)</label><select id="marca"><option value="">Sin preferencia</option><option>Neolith</option><option>Ascale (Xcelanic)</option><option>Dekton</option><option>Laminam</option><option>Coverlam</option><option>Silestone</option><option>Compac</option></select></div>
+     <div class="fld" id="coleccion-row" style="display:none"><label for="coleccion">Colección Ascale Xcelanic</label><select id="coleccion"><option value="origen">Origen (p. ej. Taj Mahal)</option><option value="signature">Signature (p. ej. Cosmopolita)</option><option value="iconic">Iconic (p. ej. Belvedere)</option></select></div>
+    </div>
+   </div>
+   <div class="cfg-step"><h3><span class="n">3</span>Medidas y grosor</h3><p class="hint">Medidas aproximadas: las exactas las tomamos nosotros en la visita.</p>
+    <div class="row3">
+     <div class="fld"><label for="ml">Metros lineales</label><input id="ml" type="number" min="0" step="0.1" value="3"><span class="help">Largo total de encimera</span></div>
+     <div class="fld"><label for="fondo">Fondo (cm)</label><input id="fondo" type="number" min="20" step="1" value="62"><span class="help">Lo habitual en cocina: 60–65 cm</span></div>
+     <div class="fld"><label for="piezas">N.º de piezas</label><input id="piezas" type="number" min="1" step="1" value="1"><span class="help">Tramos o forma en L/U</span></div>
+    </div>
+    <div class="fld"><label>Grosor</label></div>
+    <div class="opts c4"><div class="opt"><input type="radio" name="grosor" id="grosor-12" value="12" data-label="12 mm" checked><label for="grosor-12"><b>12 mm</b><small>Porcelánico</small></label></div><div class="opt"><input type="radio" name="grosor" id="grosor-20" value="20" data-label="20 mm"><label for="grosor-20"><b>20 mm</b><small>El más común</small></label></div><div class="opt"><input type="radio" name="grosor" id="grosor-30" value="30" data-label="30 mm"><label for="grosor-30"><b>30 mm</b><small>Más robusto</small></label></div><div class="opt"><input type="radio" name="grosor" id="grosor-nose" value="nose" data-label="No lo sé"><label for="grosor-nose"><b>No lo sé</b><small>Os dejo elegir</small></label></div></div>
+   </div>
+   <div class="cfg-step"><h3><span class="n">4</span>Canto y extras</h3><p class="hint">El canto es el borde visible de la encimera.</p>
+    <div class="opts c4"><div class="opt"><input type="radio" name="canto" id="canto-recto" value="recto" data-label="Recto" checked><label for="canto-recto"><svg class="edge" viewBox="0 0 80 34"><path d="M4 8h72v18H4z" fill="#e8e0d3" stroke="#9c7f3c"/></svg><b>Recto</b></label></div><div class="opt"><input type="radio" name="canto" id="canto-biselado" value="biselado" data-label="Biselado"><label for="canto-biselado"><svg class="edge" viewBox="0 0 80 34"><path d="M4 8h66l6 6v12H4z" fill="#e8e0d3" stroke="#9c7f3c"/></svg><b>Biselado</b></label></div><div class="opt"><input type="radio" name="canto" id="canto-redondeado" value="redondeado" data-label="Redondeado"><label for="canto-redondeado"><svg class="edge" viewBox="0 0 80 34"><path d="M4 8h63a9 9 0 0 1 9 9a9 9 0 0 1-9 9H4z" fill="#e8e0d3" stroke="#9c7f3c"/></svg><b>Redondeado</b></label></div><div class="opt"><input type="radio" name="canto" id="canto-inglete" value="inglete" data-label="Ingletado"><label for="canto-inglete"><svg class="edge" viewBox="0 0 80 34"><path d="M4 4h72v8H4zM68 12h8v20h-8z" fill="#e8e0d3" stroke="#9c7f3c"/></svg><b>Ingletado</b><small>Aspecto más grueso</small></label></div></div>
+    <div class="checks" style="margin-top:22px">
+     <label class="chk"><input type="checkbox" name="extra" value="fregadero" data-label="hueco fregadero" checked> Hueco para fregadero</label>
+     <label class="chk"><input type="checkbox" name="extra" value="placa" data-label="hueco placa" checked> Hueco para placa de cocción</label>
+     <label class="chk"><input type="checkbox" name="extra" value="copete" data-label="copete"> Copete (zócalo trasero)</label>
+     <label class="chk"><input type="checkbox" name="extra" value="frontal" data-label="frontal/aplacado"> Frontal o aplacado de pared</label>
+     <label class="chk"><input type="checkbox" name="extra" value="cascada" data-label="laterales en cascada"> Laterales en cascada (isla)</label>
+     <label class="chk"><input type="checkbox" name="extra" value="retirada" data-label="retirada de encimera antigua"> Retirar la encimera antigua</label>
+    </div>
+   </div>
+   <div class="cfg-step"><h3><span class="n">5</span>Tus datos</h3><p class="hint">Para enviarte el presupuesto. Puedes adjuntar un plano o fotos de tu cocina.</p>
+    <div class="row2">
+     <div class="fld"><label for="nombre">Nombre</label><input id="nombre" required autocomplete="name"></div>
+     <div class="fld"><label for="tel">Teléfono</label><input id="tel" type="tel" required autocomplete="tel"></div>
+     <div class="fld"><label for="email">Email</label><input id="email" type="email" autocomplete="email"></div>
+     <div class="fld"><label for="muni">Municipio</label><input id="muni" placeholder="p. ej. Coslada"></div>
+    </div>
+    <div class="fld"><label for="adj">Plano o fotos (opcional)</label><input id="adj" type="file" multiple accept="image/*,.pdf"></div>
+    <div class="fld"><label for="msg">Comentarios</label><textarea id="msg" rows="3" placeholder="Fecha aproximada, estado de la obra, dudas…"></textarea></div>
+    <label class="chk"><input type="checkbox" required> He leído la <a href="privacidad.html">política de privacidad</a> y acepto que KASA use mis datos para responder a esta solicitud.</label>
+    <button class="btn" type="submit" style="margin-top:10px">Enviar solicitud</button>
+   </div>
+  </form>
+  <aside class="summary">
+   <span class="eyebrow">Resumen</span><h3>Tu encimera</h3>
+   <dl>
+    <dt>Proyecto</dt><dd id="s-tipo">—</dd>
+    <dt>Material</dt><dd id="s-mat">—</dd>
+    <dt>Marca</dt><dd id="s-marca">—</dd>
+    <dt>Medidas</dt><dd id="s-med">—</dd>
+    <dt>Grosor</dt><dd id="s-gros">—</dd>
+    <dt>Canto</dt><dd id="s-canto">—</dd>
+    <dt>Extras</dt><dd id="s-extra">—</dd>
+   </dl>
+   <div class="est"><span class="eyebrow">Precio orientativo</span><div class="big" id="est-val">A medida</div><small id="est-note"></small></div>
+   <a class="btn wa" href="#" id="wa-btn">Enviar resumen por WhatsApp</a>
+   <p style="font-size:.8rem;color:#9a9083;margin-top:18px">Ejemplo de oferta anterior de KASA (marzo de 2026): encimera de 3 metros lineales en Neolith, Ascale o Coverlam de 12 mm, con corte de fregadero y placa y copete de 5 cm, medición y montaje: 790 € IVA incluido. <span class="ph">Confirmar si sigue vigente</span></p>
+  </aside>
+ </div>
+</section>
+</main>
+<footer class="ftr">
+ <div class="wrap">
+  <div class="cols">
+   <div>
+    <a class="logo" href="index.html" aria-label="KASA Luxury Kitchen Stone — inicio"><span class="l1">K.A.S.A</span><span class="l2">LUXURY</span><span class="l3">KITCHEN STONE</span></a>
+    <p>Taller de mármol y piedra en San Fernando de Henares. Diseño, fabricación y montaje de encimeras a medida para cocinas y baños.</p>
+    <div class="social">
+     <a href="https://www.facebook.com/kasaluxurykitchenstone" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.2V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6H14Z"/></svg></a>
+     <a href="https://www.instagram.com/_kitchenstone/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor"/></svg></a>
+     <a href="https://www.tiktok.com/@kasaluxurykitchenstone" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2.2 1.7 3.6 4 3.8v3.3a7.3 7.3 0 0 1-4-1.2v6.3A6 6 0 1 1 10.5 9v3.4a2.7 2.7 0 1 0 2.7 2.7V3h3.3Z"/></svg></a>
+    </div>
+   </div>
+   <div>
+    <h4>Web</h4>
+    <ul><li><a href="materiales.html">Materiales</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="tienda.html">Tienda</a></li><li><a href="presupuesto.html">Presupuesto</a></li><li><a href="sobre-nosotros.html">Sobre nosotros</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+   </div>
+   <div>
+    <h4>Información</h4>
+    <ul><li><a href="condiciones-venta.html">Condiciones de venta</a></li><li><a href="condiciones-venta.html#desistimiento">Devoluciones y desistimiento</a></li><li><a href="aviso-legal.html">Aviso legal</a></li><li><a href="privacidad.html">Política de privacidad</a></li><li><a href="cookies.html">Política de cookies</a></li><li><a href="#" data-ck-open>Configurar cookies</a></li></ul>
+   </div>
+   <div>
+    <h4>Visítanos</h4>
+    <ul>
+     <li>Av. de Castilla, 23, Nave 4<br>28830 San Fernando de Henares (Madrid)</li>
+     <li>Lunes a viernes · 9:00–14:00 y 15:00–18:00</li>
+     <li><a href="https://wa.me/34674783276" target="_blank" rel="noopener">Tel. y WhatsApp: 674 783 276</a></li>
+     <li><span class="ph">2.º teléfono: confirmar 674 964 700 o 674 694 700</span></li>
+     <li><a href="mailto:info@kasastone.com">info@kasastone.com</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="bottom">
+   <span>© 2027 KASA · Luxury Kitchen Stone · <span class="ph">Razón social a confirmar: Industrias Encimeras AG, S.L. (CIF B67988857) o «K.A.S.A. Luxury Kitchen Stone S.L.»</span></span>
+   <span><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a></span>
+  </div>
+ </div>
+</footer>
+<div class="mbar"><a class="btn wa" href="https://wa.me/34674783276" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="presupuesto.html">Presupuesto</a></div>
+<div class="ck" role="dialog" aria-label="Cookies">
+ <h4>Usamos cookies</h4>
+ <p>Usamos cookies técnicas necesarias y, solo si lo aceptas, cookies de análisis para mejorar la web. Puedes aceptarlas, rechazarlas o elegir. Más información en la <a href="cookies.html">política de cookies</a>.</p>
+ <div class="prefs">
+  <label class="chk"><input type="checkbox" checked disabled> Técnicas (siempre activas)</label>
+  <label class="chk"><input type="checkbox"> Análisis <span class="ph">herramienta pendiente</span></label>
+  <label class="chk"><input type="checkbox"> Marketing <span class="ph">si se usan</span></label>
+  <button class="btn sm ghost" data-ck="save">Guardar selección</button>
+ </div>
+ <div class="b3"><button class="btn ghost" data-ck="no">Rechazar</button><button class="btn ghost" data-ck="cfg">Configurar</button><button class="btn ghost" data-ck="ok">Aceptar</button></div>
+</div>
+<div class="lb" aria-hidden="true"><button class="x" aria-label="Cerrar">×</button><button class="pv" aria-label="Anterior">‹</button><img alt=""><button class="nx" aria-label="Siguiente">›</button><div class="cap2"></div></div>
+<div class="modal" id="modal"><div class="box"><button class="x" aria-label="Cerrar">×</button><div class="inner"></div></div></div>
+<script src="js/app.js"></script>
+</body>
+</html>
